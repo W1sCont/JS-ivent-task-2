@@ -1,0 +1,16 @@
+dl{
+    background-color: #7a8fec;
+    border: 1px solid #353545;
+}
+dt{
+    background-color: #5e5ec7;
+    padding: 2px;
+    cursor: pointer;
+    color: white;
+    border:#353545 1px solid;
+}
+dd{
+    background-color: #c7c7f5;
+    padding: 2px;
+    display: none;
+}
